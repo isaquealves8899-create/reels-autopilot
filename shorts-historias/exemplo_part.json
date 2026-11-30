@@ -1,0 +1,261 @@
+{
+ "out": "teste_parte1",
+ "series": "O HOMEM QUE SOBREVIVEU\\NA DUAS BOMBAS · PARTE 1",
+ "cta": "COMENTA\\N\"PARTE 2\"",
+ "hook_end": 7.95,
+ "hook_big": [
+  {
+   "at": "duas",
+   "text": "2 BOMBAS\\NATÔMICAS"
+  },
+  {
+   "at": "Hiroshima",
+   "text": "HIROSHIMA"
+  },
+  {
+   "at": "Nagasaki",
+   "text": "NAGASAKI"
+  },
+  {
+   "at": "em apenas",
+   "text": "EM 3 DIAS"
+  }
+ ],
+ "shots": [
+  {
+   "at": "@0",
+   "src": "vid/c2.mp4",
+   "inp": 2.25,
+   "speed": 0.8,
+   "shake": true
+  },
+  {
+   "at": "Hiroshima",
+   "src": "vid/c5.mp4",
+   "inp": 0.35,
+   "speed": 0.9,
+   "shake": true
+  },
+  {
+   "at": "Nagasaki",
+   "src": "vid/c0.mp4",
+   "len": 1.6,
+   "speed": 0.8
+  },
+  {
+   "at": "em apenas",
+   "src": "vid/hurt.mp4",
+   "inp": 1.0,
+   "speed": 1.3
+  },
+  {
+   "at": "@body",
+   "src": "vid/dorm.mp4"
+  },
+  {
+   "at": "longe da esposa",
+   "src": "img/dorm.png",
+   "zoom": [
+    1.15,
+    1.45
+   ],
+   "focus": [
+    0.38,
+    0.55
+   ]
+  },
+  {
+   "at": "projetando",
+   "src": "img/blueprint.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "at": "Seis de agosto",
+   "src": "vid/c1.mp4"
+  },
+  {
+   "at": "quando percebeu",
+   "src": "img/hanko.png",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "at": "ouviu um avião",
+   "src": "img/plane.png",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "at": "dois paraquedas",
+   "src": "vid/plane.mp4"
+  },
+  {
+   "at": "Então um",
+   "src": "vid/c2.mp4",
+   "inp": 1.1,
+   "shake": true
+  },
+  {
+   "at": "tímpanos",
+   "src": "vid/hurt.mp4"
+  },
+  {
+   "at": "passou a noite",
+   "src": "img/shelter.png",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ]
+  },
+  {
+   "at": "atravessou um rio",
+   "src": "vid/river.mp4"
+  },
+  {
+   "at": "conseguiu pegar",
+   "src": "vid/c3.mp4"
+  },
+  {
+   "at": "Chegou em Nagasaki",
+   "src": "vid/mother.mp4",
+   "inp": 0.3
+  },
+  {
+   "at": "Mesmo assim",
+   "src": "vid/c4.mp4",
+   "len": 6.5
+  },
+  {
+   "at": "chefe disse",
+   "src": "lastframe:vid/c4.mp4",
+   "zoom": [
+    1.0,
+    1.5
+   ],
+   "focus": [
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "at": "Eram onze",
+   "src": "vid/window.mp4"
+  },
+  {
+   "at": "@cta",
+   "src": "lastframe:vid/window.mp4",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "flare": true
+  }
+ ],
+ "sfx": [
+  {
+   "at": "@0",
+   "file": "flash-swell.wav",
+   "gain": 0.35
+  },
+  {
+   "at": "@0",
+   "file": "boom.wav",
+   "gain": 0.38
+  },
+  {
+   "at": "Hiroshima",
+   "file": "boom.wav",
+   "gain": 0.28,
+   "duration": 1.6
+  },
+  {
+   "at": "Nagasaki",
+   "file": "static.wav",
+   "gain": 0.12,
+   "duration": 0.5
+  },
+  {
+   "at": "em apenas",
+   "file": "thud.wav",
+   "gain": 0.5
+  },
+  {
+   "at": "Seis de agosto",
+   "file": "steps.wav",
+   "gain": 0.2,
+   "duration": 4.5
+  },
+  {
+   "at": "ouviu um avião",
+   "file": "train.wav",
+   "gain": 0.12,
+   "duration": 3.5
+  },
+  {
+   "at": "Então um",
+   "file": "flash-swell.wav",
+   "gain": 0.25
+  },
+  {
+   "at": "clarão",
+   "file": "boom.wav",
+   "gain": 0.5
+  },
+  {
+   "at": "se jogou",
+   "file": "thud.wav",
+   "gain": 0.4
+  },
+  {
+   "at": "tímpanos",
+   "file": "static.wav",
+   "gain": 0.12,
+   "duration": 1.5
+  },
+  {
+   "at": "conseguiu pegar",
+   "file": "train.wav",
+   "gain": 0.22,
+   "duration": 2.1
+  },
+  {
+   "at": "Mesmo assim",
+   "file": "paper-flip.wav",
+   "gain": 0.35
+  },
+  {
+   "at": "@cta",
+   "file": "flash-swell.wav",
+   "gain": 0.3
+  }
+ ],
+ "hook_text": "Esse homem sobreviveu a DUAS bombas atômicas! Hiroshima... e Nagasaki. Em apenas três dias.",
+ "body_text": "Agosto de 1945. Tsutomu Yamaguchi, engenheiro da Mitsubishi, vinte e nove anos. Fazia três meses que ele estava em Hiroshima, longe da esposa e do filho bebê, projetando um navio petroleiro. Seis de agosto era o último dia da viagem. Ele já ia pra estação voltar pra casa, quando percebeu que tinha esquecido o carimbo pessoal. Voltou pra buscar. Às oito e quinze, perto do estaleiro, ouviu um avião. Olhou pra cima e viu dois paraquedas caindo. Então, um clarão. Ele se jogou numa vala, e a explosão arremessou ele longe. Os tímpanos estouraram. A parte de cima do corpo ficou queimada. Ele passou a noite num abrigo. No dia seguinte, com as pontes destruídas, atravessou um rio a nado, no meio de corpos, e conseguiu pegar um trem. Chegou em Nagasaki tão enfaixado que a própria mãe achou que ele era um fantasma. Mesmo assim, no dia nove, voltou ao trabalho. Contou pro chefe que uma única bomba tinha destruído Hiroshima. O chefe disse que era impossível. Eram onze horas e dois minutos. Ele olhou pela janela... Comenta parte dois, que eu te conto o que aconteceu."
+}
