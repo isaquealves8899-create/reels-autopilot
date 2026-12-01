@@ -84,10 +84,17 @@ Abra `<out>_sheet.png` com Read e extraia quadros do gancho (`ffmpeg -vf fps=2,t
 ### B5. Entregar e pedir aprovação de agendamento
 1. Suba cada vídeo: `ro_start_upload` (video/mp4, tamanho exato) → `curl -X PUT` com os cabeçalhos devolvidos → `ro_complete_upload` → `ro_import_upload` (title = título, `generate_captions:false`). Anote os `clip_id`.
 2. `SendUserFile` com os 2 MP4.
-3. `SendUserMessage`: título, descrição ("Comenta PARTE 2" na Parte 1) e 3 a 5 hashtags (#historiareal #curiosidades + tema) de cada parte, `clip_id`, créditos gastos e saldo (`ro_whoami`), e a proposta de horário: **Parte 1 hoje às 19h, Parte 2 amanhã às 19h** (horário de Brasília), no YouTube @ilesotv, Instagram @ilesotv e TikTok DryzzClips.
+3. `SendUserMessage`: título, descrição ("Comenta PARTE 2" na Parte 1) e as hashtags padrão de cada parte, `clip_id`, créditos gastos e saldo (`ro_whoami`), e a proposta de horário: **Parte 1 hoje às 19h, Parte 2 amanhã às 19h** (horário de Brasília), no YouTube @ilesotv, Instagram @ilesotv e TikTok DryzzClips.
 4. Pergunte se pode agendar.
 
 ---
+
+## Hashtags padrão (em todo vídeo, nas 3 redes)
+Sempre estas 4 fixas, nesta ordem, no fim da descrição, **mais 1 que muda conforme o assunto**:
+```
+#historiareal #sobreviventes #curiosidades #ileso #<tema>
+```
+A do tema é uma palavra só, sem acento, a mais buscada do assunto. Exemplos: #hiroshima, #titanic, #segundaguerra, #cesio137, #alcatraz, #amazonia. Nunca mais de 5 hashtags no total.
 
 ## Fase C — agendar (só com o "sim" do usuário nesta conversa)
 1. `ro_preview_publication`: mode `at`, `scheduled_at` 19:00 do dia, timezone `America/Sao_Paulo`, `account_ids` = YouTube + Instagram + TikTok listados no topo, `ai_generated: true`, as opções de TikTok do topo, `youtube_visibility: public`, título e descrição de cada parte. Um preview por parte (Parte 1 hoje, Parte 2 amanhã).
