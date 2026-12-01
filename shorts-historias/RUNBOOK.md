@@ -94,7 +94,11 @@ Sempre estas 4 fixas, nesta ordem, no fim da descrição, **mais 1 que muda conf
 ```
 #historiareal #sobreviventes #curiosidades #ileso #<tema>
 ```
-A do tema é uma palavra só, sem acento, a mais buscada do assunto. Exemplos: #hiroshima, #titanic, #segundaguerra, #cesio137, #alcatraz, #amazonia. Nunca mais de 5 hashtags no total.
+**A `#<tema>` NÃO é fixa: troque a cada vídeo.** Você (agente) escolhe sozinho, sem perguntar ao usuário, de acordo com o assunto daquele vídeo específico. Nunca escreva literalmente `#tema`.
+- Uma palavra só, sem acento, em minúsculas: o lugar, o evento ou a palavra que as pessoas mais buscariam sobre aquela história.
+- A Parte 1 e a Parte 2 podem ter temas diferentes se o assunto mudar (ex.: Yamaguchi Parte 1 = `#hiroshima`, Parte 2 = `#nagasaki`).
+- Exemplos: Titanic → `#titanic`; césio em Goiânia → `#cesio137`; pracinha na 2ª Guerra → `#segundaguerra`; fuga de Alcatraz → `#alcatraz`; queda na floresta → `#amazonia`.
+- Nunca mais de 5 hashtags no total. Mostre as hashtags escolhidas ao usuário junto com título e descrição.
 
 ## Fase C — agendar (só com o "sim" do usuário nesta conversa)
 1. `ro_preview_publication`: mode `at`, `scheduled_at` 19:00 do dia, timezone `America/Sao_Paulo`, `account_ids` = YouTube + Instagram + TikTok listados no topo, `ai_generated: true`, as opções de TikTok do topo, `youtube_visibility: public`, título e descrição de cada parte. Um preview por parte (Parte 1 hoje, Parte 2 amanhã).
