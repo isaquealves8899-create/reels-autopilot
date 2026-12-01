@@ -23,7 +23,7 @@ part.json:
 }
 "at": texto (primeira ocorrência depois do plano anterior; ignora acentos/pontuação),
 "@0" início, "@body" começo da história, "@cta" 0,2 s antes do fim da fala da última frase,
-"@last:N" N segundos antes do fim. Planos com mais de 1,8 s ganham troca de enquadramento a cada ~1,3 s.
+"@last:N" N segundos antes do fim. Planos com mais de 1,2 s ganham troca de enquadramento a cada ~0,8 s (regra: algo novo na tela ~13 vezes a cada 10 s).
 """
 import json, os, re, subprocess, sys, unicodedata
 import numpy as np
@@ -151,7 +151,7 @@ def main(cfg_path, W):
     FR = [(1.0, .5, .5), (1.32, .5, .38), (1.15, .25, .5), (1.45, .5, .55), (1.22, .75, .45)]
 
     def reframe(src, d, i):
-        n = max(2, round(d / 1.3)); L = d / n; outs = []
+        n = max(2, round(d / 0.8)); L = d / n; outs = []
         for k in range(n):
             z, fx, fy = FR[(k + i) % len(FR)] if k else FR[0]
             w, h = int(1080 / z) // 2 * 2, int(1920 / z) // 2 * 2
@@ -190,7 +190,7 @@ def main(cfg_path, W):
             if s.get('shake'): vf += shake + ',format=yuv420p'
             if s.get('flare'): vf += ",fade=t=in:st=0:d=0.05:color=white"
             run('-loop', '1', '-i', src_path, '-vf', vf, '-frames:v', str(n), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', out)
-        if s['start'] >= H - 0.01 and d > 1.8 and not s.get('flare') and not s.get('noreframe'):
+        if s['start'] >= H - 0.01 and d > 1.2 and not s.get('flare') and not s.get('noreframe'):
             out = reframe(out, d, i)
         parts.append(out)
     open(f'{W}/_concat.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
