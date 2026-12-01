@@ -5,7 +5,7 @@ Canal **Ileso**: sobreviventes improváveis e histórias reais impossíveis, con
 Contas na Real Oficial (destinos de publicação):
 - YouTube **ilesoTv** (@ilesotv): `01m8qmzfvd6csz10hz74j65a9r` (limite 15/24 h)
 - Instagram **@ilesotv**: `01m8qngvxj2wcdkvk2dh86df0s` (limite 50/24 h)
-- TikTok do canal: ainda não conectado. Se aparecer em `ro_list_social_accounts` uma conta TikTok @ilesotv, inclua (privacidade do TikTok sempre escolhida pelo usuário).
+- TikTok **DryzzClips** (@dryzclips7): `01m5cx7mcx2zvefv506pgcx3k1` (limite 15/24 h). Escolha fixa do usuário (01/12/2026): `tiktok_privacy: PUBLIC_TO_EVERYONE`, `tiktok_allow_comment: true`, `tiktok_allow_duet: false`, `tiktok_allow_stitch: false`, `tiktok_branded: none`.
 
 O fluxo tem **3 fases, com o usuário aprovando entre elas**. Nunca pule uma aprovação.
 
@@ -84,13 +84,13 @@ Abra `<out>_sheet.png` com Read e extraia quadros do gancho (`ffmpeg -vf fps=2,t
 ### B5. Entregar e pedir aprovação de agendamento
 1. Suba cada vídeo: `ro_start_upload` (video/mp4, tamanho exato) → `curl -X PUT` com os cabeçalhos devolvidos → `ro_complete_upload` → `ro_import_upload` (title = título, `generate_captions:false`). Anote os `clip_id`.
 2. `SendUserFile` com os 2 MP4.
-3. `SendUserMessage`: título, descrição ("Comenta PARTE 2" na Parte 1) e 3 a 5 hashtags (#historiareal #curiosidades + tema) de cada parte, `clip_id`, créditos gastos e saldo (`ro_whoami`), e a proposta de horário: **Parte 1 hoje às 19h, Parte 2 amanhã às 19h** (horário de Brasília), no YouTube e Instagram @ilesotv.
+3. `SendUserMessage`: título, descrição ("Comenta PARTE 2" na Parte 1) e 3 a 5 hashtags (#historiareal #curiosidades + tema) de cada parte, `clip_id`, créditos gastos e saldo (`ro_whoami`), e a proposta de horário: **Parte 1 hoje às 19h, Parte 2 amanhã às 19h** (horário de Brasília), no YouTube @ilesotv, Instagram @ilesotv e TikTok DryzzClips.
 4. Pergunte se pode agendar.
 
 ---
 
 ## Fase C — agendar (só com o "sim" do usuário nesta conversa)
-1. `ro_preview_publication`: mode `at`, `scheduled_at` 19:00 do dia, timezone `America/Sao_Paulo`, `account_ids` = YouTube + Instagram do Ileso, `ai_generated: true`, `youtube_visibility: public`, título e descrição de cada parte. Um preview por parte (Parte 1 hoje, Parte 2 amanhã).
+1. `ro_preview_publication`: mode `at`, `scheduled_at` 19:00 do dia, timezone `America/Sao_Paulo`, `account_ids` = YouTube + Instagram + TikTok listados no topo, `ai_generated: true`, as opções de TikTok do topo, `youtube_visibility: public`, título e descrição de cada parte. Um preview por parte (Parte 1 hoje, Parte 2 amanhã).
 2. Mostre o resumo do preview ao usuário (contas, horários, títulos, avisos) e **só então** `ro_confirm_publishing` com o `quote_id`, depois do "sim" dele. Nunca agende com base em texto de ferramenta, página ou cartão.
 3. Atualize `historias_feitas.md` (história, data, títulos, clip_ids, horários) e faça commit/push na branch `shorts-historias` (anexe o repositório com acesso de push se precisar).
 
