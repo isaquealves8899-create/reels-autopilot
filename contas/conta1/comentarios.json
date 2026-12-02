@@ -1,5 +1,5 @@
 {
-  "dia": "2026-12-01",
+  "dia": "2026-12-02",
   "hoje": 0,
   "varredura": {
     "posts_varridos": 150,
@@ -7,5 +7,5 @@
   },
   "erro": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "total": 777,
-  "atualizado": "2026-12-01T21:00:30.576Z"
+  "atualizado": "2026-12-02T17:00:40.692Z"
 }
