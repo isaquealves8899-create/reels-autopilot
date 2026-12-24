@@ -147,7 +147,7 @@ def plano():
             sp=S.get((d.month,d.day,per))
             if sp:t1,t2,fr,leg,tema=sp
             else:
-                fr=dict(m=M,t=A,n=N)[per][ix[per]];ix[per]+=1;t1,t2=TT[per];tema=None;leg=f"{GG[per]} {E[per][(i+k)%6]} {Q[per][i%17]}"
+                fr=dict(m=M,t=A,n=N)[per][ix[per]];ix[per]+=1;t1,t2=TT[per];tema=None;leg=f"{GG[per]} {E[per][(i+k)%6]} {Q[per][(i+dict(m=0,t=5,n=8)[per])%17]}"
             w=datetime(d.year,d.month,d.day,*HOR[per],tzinfo=ET)
             out.append(dict(id=f"{d}_{ {'m':'1_morning','t':'2_afternoon','n':'3_night'}[per]}".replace(' ',''),i=i,per=per,frase=fr,t1=t1,t2=t2,tema=tema,legenda=leg,dueAt=w.isoformat()))
     return out
