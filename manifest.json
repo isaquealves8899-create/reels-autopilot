@@ -1,0 +1,1616 @@
+[
+{
+"id": "2026-12-25_2_afternoon",
+"dueAt": "2026-12-25T13:00:00-05:00",
+"legenda": "Merry Christmas! 🎄 What is on your table today?",
+"frase": "May your table be full and your heart be even fuller today"
+},
+{
+"id": "2026-12-25_3_night",
+"dueAt": "2026-12-25T21:00:00-05:00",
+"legenda": "Good night and Merry Christmas! ✨ What was your favorite moment today?",
+"frase": "May the joy of Christmas stay in your home all year long"
+},
+{
+"id": "2026-12-26_1_morning",
+"dueAt": "2026-12-26T07:30:00-05:00",
+"legenda": "Good morning! 🌷 Coffee or tea this morning?",
+"frase": "May your morning be gentle and your day be full of good news"
+},
+{
+"id": "2026-12-26_2_afternoon",
+"dueAt": "2026-12-26T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 Coffee or tea right now?",
+"frase": "Half the day is done. Be proud of what you have done"
+},
+{
+"id": "2026-12-26_3_night",
+"dueAt": "2026-12-26T21:00:00-05:00",
+"legenda": "Good night! ⭐ What are you thankful for tonight?",
+"frase": "May your night be peaceful and your dreams be sweet"
+},
+{
+"id": "2026-12-27_1_morning",
+"dueAt": "2026-12-27T07:30:00-05:00",
+"legenda": "Good morning! 🌸 How did you sleep last night?",
+"frase": "Wake up, breathe deep, and trust that good things are coming"
+},
+{
+"id": "2026-12-27_2_afternoon",
+"dueAt": "2026-12-27T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What did you have for lunch?",
+"frase": "Take a break. Even flowers rest in the shade"
+},
+{
+"id": "2026-12-27_3_night",
+"dueAt": "2026-12-27T21:00:00-05:00",
+"legenda": "Good night! 🌌 Early sleeper or night owl?",
+"frase": "You did enough today. Now let your heart rest"
+},
+{
+"id": "2026-12-28_1_morning",
+"dueAt": "2026-12-28T07:30:00-05:00",
+"legenda": "Good morning! ☕ What is the first thing you do when you wake up?",
+"frase": "A new day is a new chance to be happy. Take it"
+},
+{
+"id": "2026-12-28_2_afternoon",
+"dueAt": "2026-12-28T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 What is the best thing that happened today?",
+"frase": "May your afternoon be calm, warm and full of light"
+},
+{
+"id": "2026-12-28_3_night",
+"dueAt": "2026-12-28T21:00:00-05:00",
+"legenda": "Good night! 💤 What helps you fall asleep?",
+"frase": "Close your eyes and give your worries to God"
+},
+{
+"id": "2026-12-29_1_morning",
+"dueAt": "2026-12-29T07:30:00-05:00",
+"legenda": "Good morning! 🌼 Where are you waking up today?",
+"frase": "May every step you take today lead you to something beautiful"
+},
+{
+"id": "2026-12-29_2_afternoon",
+"dueAt": "2026-12-29T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ Where are you spending the afternoon?",
+"frase": "A cup of coffee and a kind thought can save the day"
+},
+{
+"id": "2026-12-29_3_night",
+"dueAt": "2026-12-29T21:00:00-05:00",
+"legenda": "Good night! 🌙 Who are you praying for tonight?",
+"frase": "May angels watch over you and your family tonight"
+},
+{
+"id": "2026-12-30_1_morning",
+"dueAt": "2026-12-30T07:30:00-05:00",
+"legenda": "Good morning! 💛 What are you looking forward to today?",
+"frase": "Start slow, smile often, and let your heart lead the way"
+},
+{
+"id": "2026-12-30_2_afternoon",
+"dueAt": "2026-12-30T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What is your favorite way to relax?",
+"frase": "It is never too late to have a good day"
+},
+{
+"id": "2026-12-30_3_night",
+"dueAt": "2026-12-30T21:00:00-05:00",
+"legenda": "Good night! ✨ One word for your day?",
+"frase": "Tomorrow is a fresh page. Sleep well"
+},
+{
+"id": "2026-12-31_1_morning",
+"dueAt": "2026-12-31T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Last day of the year. What are you most thankful for?",
+"frase": "One last sunrise this year. Thank you for every lesson and every blessing"
+},
+{
+"id": "2026-12-31_2_afternoon",
+"dueAt": "2026-12-31T13:00:00-05:00",
+"legenda": "Good afternoon! ✨ What are you leaving behind this year?",
+"frase": "Leave the heavy things in the old year and take only love with you"
+},
+{
+"id": "2026-12-31_3_night",
+"dueAt": "2026-12-31T21:00:00-05:00",
+"legenda": "Happy New Year! 🎆 What is your wish for 2027?",
+"frase": "May the new year bring you health, peace and a thousand reasons to smile"
+},
+{
+"id": "2027-01-01_1_morning",
+"dueAt": "2027-01-01T07:30:00-05:00",
+"legenda": "Good morning and Happy New Year! 🎉 One word for your 2027?",
+"frase": "A brand new year, a brand new page. May yours be full of blessings"
+},
+{
+"id": "2027-01-01_2_afternoon",
+"dueAt": "2027-01-01T13:00:00-05:00",
+"legenda": "Good afternoon! ✨ How are you spending the first day of the year?",
+"frase": "May this year be gentle with your heart and generous with your dreams"
+},
+{
+"id": "2027-01-01_3_night",
+"dueAt": "2027-01-01T21:00:00-05:00",
+"legenda": "Good night! 🌙 How was the first day of your year?",
+"frase": "Day one is done. May the other 364 be just as full of hope"
+},
+{
+"id": "2027-01-02_1_morning",
+"dueAt": "2027-01-02T07:30:00-05:00",
+"legenda": "Good morning! 🌸 How is the weather where you live?",
+"frase": "Today is a gift. Open it with a grateful heart"
+},
+{
+"id": "2027-01-02_2_afternoon",
+"dueAt": "2027-01-02T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What are you doing this evening?",
+"frase": "May the rest of your day be lighter than the start"
+},
+{
+"id": "2027-01-02_3_night",
+"dueAt": "2027-01-02T21:00:00-05:00",
+"legenda": "Good night! 🌌 What time do you usually go to bed?",
+"frase": "Let the stars keep watch while you rest"
+},
+{
+"id": "2027-01-03_1_morning",
+"dueAt": "2027-01-03T07:30:00-05:00",
+"legenda": "Good morning! ☕ What made you smile this morning?",
+"frase": "May your coffee be warm and your worries be small"
+},
+{
+"id": "2027-01-03_2_afternoon",
+"dueAt": "2027-01-03T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Sunny or cloudy where you are?",
+"frase": "Pause for a minute. Breathe. You are doing fine"
+},
+{
+"id": "2027-01-03_3_night",
+"dueAt": "2027-01-03T21:00:00-05:00",
+"legenda": "Good night! 💤 What are you looking forward to tomorrow?",
+"frase": "May the quiet of the night heal your tired heart"
+},
+{
+"id": "2027-01-04_1_morning",
+"dueAt": "2027-01-04T07:30:00-05:00",
+"legenda": "Good morning! 🌼 Early bird or five more minutes?",
+"frase": "You made it through every hard day so far. Shine today"
+},
+{
+"id": "2027-01-04_2_afternoon",
+"dueAt": "2027-01-04T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What always makes you laugh?",
+"frase": "Sending you a warm hug in the middle of your day"
+},
+{
+"id": "2027-01-04_3_night",
+"dueAt": "2027-01-04T21:00:00-05:00",
+"legenda": "Good night! 🌙 Fan on or total silence?",
+"frase": "Be thankful for today and hopeful for tomorrow"
+},
+{
+"id": "2027-01-05_1_morning",
+"dueAt": "2027-01-05T07:30:00-05:00",
+"legenda": "Good morning! 💛 What is for breakfast?",
+"frase": "May peace walk with you wherever you go today"
+},
+{
+"id": "2027-01-05_2_afternoon",
+"dueAt": "2027-01-05T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ Sweet or salty snack?",
+"frase": "May good news find you before the sun goes down"
+},
+{
+"id": "2027-01-05_3_night",
+"dueAt": "2027-01-05T21:00:00-05:00",
+"legenda": "Good night! ✨ What was your small win today?",
+"frase": "Put the day down gently. You carried it well"
+},
+{
+"id": "2027-01-06_1_morning",
+"dueAt": "2027-01-06T07:30:00-05:00",
+"legenda": "Good morning! ☀️ What song starts your day right?",
+"frase": "Someone is thinking of you and hoping your day is wonderful"
+},
+{
+"id": "2027-01-06_2_afternoon",
+"dueAt": "2027-01-06T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What is one thing you finished today?",
+"frase": "Slow down and enjoy the little things around you"
+},
+{
+"id": "2027-01-06_3_night",
+"dueAt": "2027-01-06T21:00:00-05:00",
+"legenda": "Good night! 💜 Tea before bed, yes or no?",
+"frase": "May you fall asleep with a smile and wake up with hope"
+},
+{
+"id": "2027-01-07_1_morning",
+"dueAt": "2027-01-07T07:30:00-05:00",
+"legenda": "Good morning! 🌷 Who do you want to hug today?",
+"frase": "Let the sun remind you that light always comes back"
+},
+{
+"id": "2027-01-07_2_afternoon",
+"dueAt": "2027-01-07T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 Who would you like to have coffee with?",
+"frase": "You are halfway there. Keep your heart happy"
+},
+{
+"id": "2027-01-07_3_night",
+"dueAt": "2027-01-07T21:00:00-05:00",
+"legenda": "Good night! ⭐ Who did you talk to today that made you happy?",
+"frase": "The moon is proof that beauty shines in the dark too"
+},
+{
+"id": "2027-01-08_1_morning",
+"dueAt": "2027-01-08T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What is one good thing about today?",
+"frase": "May your home be happy and your heart be light today"
+},
+{
+"id": "2027-01-08_2_afternoon",
+"dueAt": "2027-01-08T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What is your comfort food?",
+"frase": "May your afternoon be sweet like time with old friends"
+},
+{
+"id": "2027-01-08_3_night",
+"dueAt": "2027-01-08T21:00:00-05:00",
+"legenda": "Good night! 🌌 Books or TV before bed?",
+"frase": "Rest now. Not everything needs an answer tonight"
+},
+{
+"id": "2027-01-09_1_morning",
+"dueAt": "2027-01-09T07:30:00-05:00",
+"legenda": "Good morning! ☕ Sunrise at the beach or in the mountains?",
+"frase": "Good things take time. Keep going, you are doing great"
+},
+{
+"id": "2027-01-09_2_afternoon",
+"dueAt": "2027-01-09T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Nap or walk this afternoon?",
+"frase": "Send a kind message to someone today. It matters"
+},
+{
+"id": "2027-01-09_3_night",
+"dueAt": "2027-01-09T21:00:00-05:00",
+"legenda": "Good night! 💤 What are you letting go of tonight?",
+"frase": "May tonight bring you the peace you have been missing"
+},
+{
+"id": "2027-01-10_1_morning",
+"dueAt": "2027-01-10T07:30:00-05:00",
+"legenda": "Good morning! 🌼 What are you praying for today?",
+"frase": "Wake up with hope and go to bed with gratitude"
+},
+{
+"id": "2027-01-10_2_afternoon",
+"dueAt": "2027-01-10T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What made you smile today?",
+"frase": "Your effort counts, even when nobody claps"
+},
+{
+"id": "2027-01-10_3_night",
+"dueAt": "2027-01-10T21:00:00-05:00",
+"legenda": "Good night! 🌙 Where would you like to wake up tomorrow?",
+"frase": "Whatever today was, it is over. Breathe and rest"
+},
+{
+"id": "2027-01-11_1_morning",
+"dueAt": "2027-01-11T07:30:00-05:00",
+"legenda": "Good morning! 💛 What are you grateful for today?",
+"frase": "May today surprise you with something that makes you smile"
+},
+{
+"id": "2027-01-11_2_afternoon",
+"dueAt": "2027-01-11T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ How is your day going so far?",
+"frase": "May peace sit beside you this afternoon"
+},
+{
+"id": "2027-01-11_3_night",
+"dueAt": "2027-01-11T21:00:00-05:00",
+"legenda": "Good night! ✨ What was the best part of your day?",
+"frase": "Sweet dreams to every heart that worked hard today"
+},
+{
+"id": "2027-01-12_1_morning",
+"dueAt": "2027-01-12T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Coffee or tea this morning?",
+"frase": "Your kindness makes the world softer. Never lose it"
+},
+{
+"id": "2027-01-12_2_afternoon",
+"dueAt": "2027-01-12T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 Coffee or tea right now?",
+"frase": "Drink some water, stretch a little, and smile again"
+},
+{
+"id": "2027-01-12_3_night",
+"dueAt": "2027-01-12T21:00:00-05:00",
+"legenda": "Good night! 💜 What are you thankful for tonight?",
+"frase": "May your home be calm and your bed be warm"
+},
+{
+"id": "2027-01-13_1_morning",
+"dueAt": "2027-01-13T07:30:00-05:00",
+"legenda": "Good morning! 🌷 How did you sleep last night?",
+"frase": "A thankful heart turns an ordinary day into a blessing"
+},
+{
+"id": "2027-01-13_2_afternoon",
+"dueAt": "2027-01-13T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What did you have for lunch?",
+"frase": "A good heart always finds its way"
+},
+{
+"id": "2027-01-13_3_night",
+"dueAt": "2027-01-13T21:00:00-05:00",
+"legenda": "Good night! ⭐ Early sleeper or night owl?",
+"frase": "Thank you, today, for every little blessing"
+},
+{
+"id": "2027-01-14_1_morning",
+"dueAt": "2027-01-14T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What is the first thing you do when you wake up?",
+"frase": "May God bless your day and everyone you love"
+},
+{
+"id": "2027-01-14_2_afternoon",
+"dueAt": "2027-01-14T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What is the best thing that happened today?",
+"frase": "May you find joy in something simple this afternoon"
+},
+{
+"id": "2027-01-14_3_night",
+"dueAt": "2027-01-14T21:00:00-05:00",
+"legenda": "Good night! 🌌 What helps you fall asleep?",
+"frase": "Sleep is a soft place to put down heavy things"
+},
+{
+"id": "2027-01-15_1_morning",
+"dueAt": "2027-01-15T07:30:00-05:00",
+"legenda": "Good morning! ☕ Where are you waking up today?",
+"frase": "Leave yesterday behind. This morning belongs to you"
+},
+{
+"id": "2027-01-15_2_afternoon",
+"dueAt": "2027-01-15T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Where are you spending the afternoon?",
+"frase": "The day is not over. Something lovely can still happen"
+},
+{
+"id": "2027-01-15_3_night",
+"dueAt": "2027-01-15T21:00:00-05:00",
+"legenda": "Good night! 💤 Who are you praying for tonight?",
+"frase": "May your mind be quiet and your heart be full"
+},
+{
+"id": "2027-01-16_1_morning",
+"dueAt": "2027-01-16T07:30:00-05:00",
+"legenda": "Good morning! 🌼 What are you looking forward to today?",
+"frase": "Little joys count too. Notice every one of them today"
+},
+{
+"id": "2027-01-16_2_afternoon",
+"dueAt": "2027-01-16T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What is your favorite way to relax?",
+"frase": "Rest is not laziness. It is how you bloom again"
+},
+{
+"id": "2027-01-16_3_night",
+"dueAt": "2027-01-16T21:00:00-05:00",
+"legenda": "Good night! 🌙 One word for your day?",
+"frase": "Tonight, forgive the day and forgive yourself"
+},
+{
+"id": "2027-01-17_1_morning",
+"dueAt": "2027-01-17T07:30:00-05:00",
+"legenda": "Good morning! 💛 Who are you sending good vibes to today?",
+"frase": "May your day be as lovely as the love you give"
+},
+{
+"id": "2027-01-17_2_afternoon",
+"dueAt": "2027-01-17T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ Who deserves a thank you today?",
+"frase": "May God give you strength for the rest of the day"
+},
+{
+"id": "2027-01-17_3_night",
+"dueAt": "2027-01-17T21:00:00-05:00",
+"legenda": "Good night! ✨ Can you see the moon from your window?",
+"frase": "May God hold everything you cannot"
+},
+{
+"id": "2027-01-18_1_morning",
+"dueAt": "2027-01-18T07:30:00-05:00",
+"legenda": "Good morning! ☀️ One word for your morning?",
+"frase": "Be proud of how far you have come. Keep walking"
+},
+{
+"id": "2027-01-18_2_afternoon",
+"dueAt": "2027-01-18T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 One word for your day so far?",
+"frase": "Look up for a moment. The sky is putting on a show"
+},
+{
+"id": "2027-01-18_3_night",
+"dueAt": "2027-01-18T21:00:00-05:00",
+"legenda": "Good night! 💜 What made you smile today?",
+"frase": "The night is not the end. It is a pause before the light"
+},
+{
+"id": "2027-01-19_1_morning",
+"dueAt": "2027-01-19T07:30:00-05:00",
+"legenda": "Good morning! 🌷 How is the weather where you live?",
+"frase": "Fresh morning, fresh mind, fresh start"
+},
+{
+"id": "2027-01-19_2_afternoon",
+"dueAt": "2027-01-19T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What are you doing this evening?",
+"frase": "Keep your face toward the light and keep going"
+},
+{
+"id": "2027-01-19_3_night",
+"dueAt": "2027-01-19T21:00:00-05:00",
+"legenda": "Good night! ⭐ What time do you usually go to bed?",
+"frase": "Good things are being prepared for you. Rest now"
+},
+{
+"id": "2027-01-20_1_morning",
+"dueAt": "2027-01-20T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What made you smile this morning?",
+"frase": "May the right doors open for you today"
+},
+{
+"id": "2027-01-20_2_afternoon",
+"dueAt": "2027-01-20T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 Sunny or cloudy where you are?",
+"frase": "May this afternoon bring you a reason to smile"
+},
+{
+"id": "2027-01-20_3_night",
+"dueAt": "2027-01-20T21:00:00-05:00",
+"legenda": "Good night! 🌌 What are you looking forward to tomorrow?",
+"frase": "May you dream of the places and people you love"
+},
+{
+"id": "2027-01-21_1_morning",
+"dueAt": "2027-01-21T07:30:00-05:00",
+"legenda": "Good morning! ☕ Early bird or five more minutes?",
+"frase": "Smile first today. The world may just smile back"
+},
+{
+"id": "2027-01-21_2_afternoon",
+"dueAt": "2027-01-21T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 What always makes you laugh?",
+"frase": "Be patient with yourself. You are doing your best"
+},
+{
+"id": "2027-01-21_3_night",
+"dueAt": "2027-01-21T21:00:00-05:00",
+"legenda": "Good night! 💤 Fan on or total silence?",
+"frase": "You are safe, you are loved, and tomorrow is new"
+},
+{
+"id": "2027-01-22_1_morning",
+"dueAt": "2027-01-22T07:30:00-05:00",
+"legenda": "Good morning! 🌼 What is for breakfast?",
+"frase": "You are stronger than you think and more loved than you know"
+},
+{
+"id": "2027-01-22_2_afternoon",
+"dueAt": "2027-01-22T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ Sweet or salty snack?",
+"frase": "A little laughter can fix a long day"
+},
+{
+"id": "2027-01-22_3_night",
+"dueAt": "2027-01-22T21:00:00-05:00",
+"legenda": "Good night! 🌙 What was your small win today?",
+"frase": "Turn off the light and turn on your hope"
+},
+{
+"id": "2027-01-23_1_morning",
+"dueAt": "2027-01-23T07:30:00-05:00",
+"legenda": "Good morning! 💛 What song starts your day right?",
+"frase": "May your heart be calm and your path be clear"
+},
+{
+"id": "2027-01-23_2_afternoon",
+"dueAt": "2027-01-23T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What is one thing you finished today?",
+"frase": "May your heart stay soft in a busy world"
+},
+{
+"id": "2027-01-23_3_night",
+"dueAt": "2027-01-23T21:00:00-05:00",
+"legenda": "Good night! ✨ Tea before bed, yes or no?",
+"frase": "May this night wash away the stress of the day"
+},
+{
+"id": "2027-01-24_1_morning",
+"dueAt": "2027-01-24T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Who do you want to hug today?",
+"frase": "Choose joy this morning. It looks good on you"
+},
+{
+"id": "2027-01-24_2_afternoon",
+"dueAt": "2027-01-24T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 Who would you like to have coffee with?",
+"frase": "Thank you for being someone others can count on"
+},
+{
+"id": "2027-01-24_3_night",
+"dueAt": "2027-01-24T21:00:00-05:00",
+"legenda": "Good night! 💜 Who did you talk to today that made you happy?",
+"frase": "Even the sun rests. You can too"
+},
+{
+"id": "2027-01-25_1_morning",
+"dueAt": "2027-01-25T07:30:00-05:00",
+"legenda": "Good morning! 🌷 What is one good thing about today?",
+"frase": "Every sunrise whispers the same thing: try again"
+},
+{
+"id": "2027-01-25_2_afternoon",
+"dueAt": "2027-01-25T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What is your comfort food?",
+"frase": "Whatever happened this morning, you can start again now"
+},
+{
+"id": "2027-01-25_3_night",
+"dueAt": "2027-01-25T21:00:00-05:00",
+"legenda": "Good night! ⭐ Books or TV before bed?",
+"frase": "Say a little prayer, take a deep breath, and let go"
+},
+{
+"id": "2027-01-26_1_morning",
+"dueAt": "2027-01-26T07:30:00-05:00",
+"legenda": "Good morning! 🌸 Sunrise at the beach or in the mountains?",
+"frase": "May your day begin with peace and end with a smile"
+},
+{
+"id": "2027-01-26_2_afternoon",
+"dueAt": "2027-01-26T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 Nap or walk this afternoon?",
+"frase": "May your afternoon smell like coffee and feel like home"
+},
+{
+"id": "2027-01-26_3_night",
+"dueAt": "2027-01-26T21:00:00-05:00",
+"legenda": "Good night! 🌌 What are you letting go of tonight?",
+"frase": "May your worries fall asleep before you do"
+},
+{
+"id": "2027-01-27_1_morning",
+"dueAt": "2027-01-27T07:30:00-05:00",
+"legenda": "Good morning! ☕ What are you praying for today?",
+"frase": "Do one kind thing today, even if nobody sees it"
+},
+{
+"id": "2027-01-27_2_afternoon",
+"dueAt": "2027-01-27T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 What made you smile today?",
+"frase": "Let the small worries go. They were never that big"
+},
+{
+"id": "2027-01-27_3_night",
+"dueAt": "2027-01-27T21:00:00-05:00",
+"legenda": "Good night! 💤 Where would you like to wake up tomorrow?",
+"frase": "End the day with love and it will begin with joy"
+},
+{
+"id": "2027-01-28_1_morning",
+"dueAt": "2027-01-28T07:30:00-05:00",
+"legenda": "Good morning! 🌼 What are you grateful for today?",
+"frase": "The best mornings start with a thankful heart"
+},
+{
+"id": "2027-01-28_2_afternoon",
+"dueAt": "2027-01-28T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ How is your day going so far?",
+"frase": "You matter more than your to-do list"
+},
+{
+"id": "2027-01-28_3_night",
+"dueAt": "2027-01-28T21:00:00-05:00",
+"legenda": "Good night! 🌙 What was the best part of your day?",
+"frase": "Wishing you soft pillows and softer thoughts"
+},
+{
+"id": "2027-01-29_1_morning",
+"dueAt": "2027-01-29T07:30:00-05:00",
+"legenda": "Good morning! 💛 Coffee or tea this morning?",
+"frase": "May laughter find you early today"
+},
+{
+"id": "2027-01-29_2_afternoon",
+"dueAt": "2027-01-29T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ Coffee or tea right now?",
+"frase": "May kind people cross your path today"
+},
+{
+"id": "2027-01-29_3_night",
+"dueAt": "2027-01-29T21:00:00-05:00",
+"legenda": "Good night! ✨ What are you thankful for tonight?",
+"frase": "May peace fill every room of your home tonight"
+},
+{
+"id": "2027-01-30_1_morning",
+"dueAt": "2027-01-30T07:30:00-05:00",
+"legenda": "Good morning! ☀️ How did you sleep last night?",
+"frase": "Hold on to hope. Better days know your address"
+},
+{
+"id": "2027-01-30_2_afternoon",
+"dueAt": "2027-01-30T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What did you have for lunch?",
+"frase": "Good things are still on the way. Do not give up now"
+},
+{
+"id": "2027-01-30_3_night",
+"dueAt": "2027-01-30T21:00:00-05:00",
+"legenda": "Good night! 💜 Early sleeper or night owl?",
+"frase": "The best is still ahead. Sleep on that"
+},
+{
+"id": "2027-01-31_1_morning",
+"dueAt": "2027-01-31T07:30:00-05:00",
+"legenda": "Good morning! 🌷 What is the first thing you do when you wake up?",
+"frase": "Today, give yourself the love you give everyone else"
+},
+{
+"id": "2027-01-31_2_afternoon",
+"dueAt": "2027-01-31T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What is the best thing that happened today?",
+"frase": "Call someone you love. It will make two people happy"
+},
+{
+"id": "2027-01-31_3_night",
+"dueAt": "2027-01-31T21:00:00-05:00",
+"legenda": "Good night! ⭐ What helps you fall asleep?",
+"frase": "You were stronger today than you realize"
+},
+{
+"id": "2027-02-01_1_morning",
+"dueAt": "2027-02-01T07:30:00-05:00",
+"legenda": "Good morning! 🌸 Where are you waking up today?",
+"frase": "May your family be safe, happy and close to your heart"
+},
+{
+"id": "2027-02-01_2_afternoon",
+"dueAt": "2027-02-01T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 Where are you spending the afternoon?",
+"frase": "May your day keep getting better from here"
+},
+{
+"id": "2027-02-01_3_night",
+"dueAt": "2027-02-01T21:00:00-05:00",
+"legenda": "Good night! 🌌 Who are you praying for tonight?",
+"frase": "May your dreams be bigger than your fears"
+},
+{
+"id": "2027-02-02_1_morning",
+"dueAt": "2027-02-02T07:30:00-05:00",
+"legenda": "Good morning! ☕ What are you looking forward to today?",
+"frase": "Take today one small step at a time"
+},
+{
+"id": "2027-02-02_2_afternoon",
+"dueAt": "2027-02-02T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 What is your favorite way to relax?",
+"frase": "Turn on your favorite song and enjoy this moment"
+},
+{
+"id": "2027-02-02_3_night",
+"dueAt": "2027-02-02T21:00:00-05:00",
+"legenda": "Good night! 💤 One word for your day?",
+"frase": "Let tonight be gentle with you"
+},
+{
+"id": "2027-02-03_1_morning",
+"dueAt": "2027-02-03T07:30:00-05:00",
+"legenda": "Good morning! 🌼 Who are you sending good vibes to today?",
+"frase": "A soft heart is a strong heart. Have a lovely day"
+},
+{
+"id": "2027-02-03_2_afternoon",
+"dueAt": "2027-02-03T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ Who deserves a thank you today?",
+"frase": "There is beauty in ordinary afternoons"
+},
+{
+"id": "2027-02-03_3_night",
+"dueAt": "2027-02-03T21:00:00-05:00",
+"legenda": "Good night! 🌙 Can you see the moon from your window?",
+"frase": "Count your blessings and you will sleep smiling"
+},
+{
+"id": "2027-02-04_1_morning",
+"dueAt": "2027-02-04T07:30:00-05:00",
+"legenda": "Good morning! 💛 One word for your morning?",
+"frase": "May blessings find you in the most unexpected places"
+},
+{
+"id": "2027-02-04_2_afternoon",
+"dueAt": "2027-02-04T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ One word for your day so far?",
+"frase": "May you feel appreciated today, because you are"
+},
+{
+"id": "2027-02-04_3_night",
+"dueAt": "2027-02-04T21:00:00-05:00",
+"legenda": "Good night! ✨ What made you smile today?",
+"frase": "May tomorrow bring the answer you are waiting for"
+},
+{
+"id": "2027-02-05_1_morning",
+"dueAt": "2027-02-05T07:30:00-05:00",
+"legenda": "Good morning! ☀️ How is the weather where you live?",
+"frase": "Rise up. There is still so much good ahead of you"
+},
+{
+"id": "2027-02-05_2_afternoon",
+"dueAt": "2027-02-05T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What are you doing this evening?",
+"frase": "Take five minutes just for you. You earned them"
+},
+{
+"id": "2027-02-05_3_night",
+"dueAt": "2027-02-05T21:00:00-05:00",
+"legenda": "Good night! 💜 What time do you usually go to bed?",
+"frase": "Rest your body, quiet your mind, trust your heart"
+},
+{
+"id": "2027-02-06_1_morning",
+"dueAt": "2027-02-06T07:30:00-05:00",
+"legenda": "Good morning! 🌷 What made you smile this morning?",
+"frase": "Your presence is a gift to someone today"
+},
+{
+"id": "2027-02-06_2_afternoon",
+"dueAt": "2027-02-06T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 Sunny or cloudy where you are?",
+"frase": "A grateful heart is a happy place to live"
+},
+{
+"id": "2027-02-06_3_night",
+"dueAt": "2027-02-06T21:00:00-05:00",
+"legenda": "Good night! ⭐ What are you looking forward to tomorrow?",
+"frase": "Someone is grateful for you tonight"
+},
+{
+"id": "2027-02-07_1_morning",
+"dueAt": "2027-02-07T07:30:00-05:00",
+"legenda": "Good morning! 🌸 Early bird or five more minutes?",
+"frase": "May your worries be light and your blessings be many"
+},
+{
+"id": "2027-02-07_2_afternoon",
+"dueAt": "2027-02-07T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What always makes you laugh?",
+"frase": "May the sunshine reach every corner of your heart"
+},
+{
+"id": "2027-02-07_3_night",
+"dueAt": "2027-02-07T21:00:00-05:00",
+"legenda": "Good night! 🌌 Fan on or total silence?",
+"frase": "May the moon light your dreams until morning"
+},
+{
+"id": "2027-02-08_1_morning",
+"dueAt": "2027-02-08T07:30:00-05:00",
+"legenda": "Good morning! ☕ What is for breakfast?",
+"frase": "Speak kindly to yourself this morning. You are listening"
+},
+{
+"id": "2027-02-08_2_afternoon",
+"dueAt": "2027-02-08T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Sweet or salty snack?",
+"frase": "Do not carry the whole day at once. Just this hour"
+},
+{
+"id": "2027-02-08_3_night",
+"dueAt": "2027-02-08T21:00:00-05:00",
+"legenda": "Good night! 💤 What was your small win today?",
+"frase": "What you could not finish today can wait until morning"
+},
+{
+"id": "2027-02-09_1_morning",
+"dueAt": "2027-02-09T07:30:00-05:00",
+"legenda": "Good morning! 🌼 What song starts your day right?",
+"frase": "A quiet morning can heal a tired heart"
+},
+{
+"id": "2027-02-09_2_afternoon",
+"dueAt": "2027-02-09T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What is one thing you finished today?",
+"frase": "Kindness never goes out of style"
+},
+{
+"id": "2027-02-09_3_night",
+"dueAt": "2027-02-09T21:00:00-05:00",
+"legenda": "Good night! 🌙 Tea before bed, yes or no?",
+"frase": "Peace is the best blanket"
+},
+{
+"id": "2027-02-10_1_morning",
+"dueAt": "2027-02-10T07:30:00-05:00",
+"legenda": "Good morning! 💛 Who do you want to hug today?",
+"frase": "May today bring you closer to what you have been praying for"
+},
+{
+"id": "2027-02-10_2_afternoon",
+"dueAt": "2027-02-10T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ Who would you like to have coffee with?",
+"frase": "May your work be light and your blessings be heavy"
+},
+{
+"id": "2027-02-10_3_night",
+"dueAt": "2027-02-10T21:00:00-05:00",
+"legenda": "Good night! ✨ Who did you talk to today that made you happy?",
+"frase": "May you sleep deeply and wake up renewed"
+},
+{
+"id": "2027-02-11_1_morning",
+"dueAt": "2027-02-11T07:30:00-05:00",
+"legenda": "Good morning! ☀️ What is one good thing about today?",
+"frase": "Bloom at your own pace. You are not late"
+},
+{
+"id": "2027-02-11_2_afternoon",
+"dueAt": "2027-02-11T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What is your comfort food?",
+"frase": "You are someone's favorite part of the day"
+},
+{
+"id": "2027-02-11_3_night",
+"dueAt": "2027-02-11T21:00:00-05:00",
+"legenda": "Good night! 💜 Books or TV before bed?",
+"frase": "Every ending is quietly becoming a beginning"
+},
+{
+"id": "2027-02-12_1_morning",
+"dueAt": "2027-02-12T07:30:00-05:00",
+"legenda": "Good morning! 🌷 Sunrise at the beach or in the mountains?",
+"frase": "Look around. You already have so much to be thankful for"
+},
+{
+"id": "2027-02-12_2_afternoon",
+"dueAt": "2027-02-12T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 Nap or walk this afternoon?",
+"frase": "Breathe in peace, breathe out worry"
+},
+{
+"id": "2027-02-12_3_night",
+"dueAt": "2027-02-12T21:00:00-05:00",
+"legenda": "Good night! ⭐ What are you letting go of tonight?",
+"frase": "Tonight, keep only the good moments"
+},
+{
+"id": "2027-02-13_1_morning",
+"dueAt": "2027-02-13T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What are you praying for today?",
+"frase": "May your day be sweet, simple and full of love"
+},
+{
+"id": "2027-02-13_2_afternoon",
+"dueAt": "2027-02-13T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What made you smile today?",
+"frase": "May your family be the best part of your day"
+},
+{
+"id": "2027-02-13_3_night",
+"dueAt": "2027-02-13T21:00:00-05:00",
+"legenda": "Good night! 🌌 Where would you like to wake up tomorrow?",
+"frase": "May your family sleep safe and happy tonight"
+},
+{
+"id": "2027-02-14_1_morning",
+"dueAt": "2027-02-14T07:30:00-05:00",
+"legenda": "Good morning and Happy Valentine's Day! ❤️ Who has your heart today?",
+"frase": "May you feel loved today, by others and by yourself"
+},
+{
+"id": "2027-02-14_2_afternoon",
+"dueAt": "2027-02-14T13:00:00-05:00",
+"legenda": "Good afternoon! 💕 What little thing makes you feel loved?",
+"frase": "Love is in the little things. May your day be full of them"
+},
+{
+"id": "2027-02-14_3_night",
+"dueAt": "2027-02-14T21:00:00-05:00",
+"legenda": "Good night! ❤️ How long have you been with your love?",
+"frase": "Real love feels like peace. May yours last a lifetime"
+},
+{
+"id": "2027-02-15_1_morning",
+"dueAt": "2027-02-15T07:30:00-05:00",
+"legenda": "Good morning! 🌼 Coffee or tea this morning?",
+"frase": "Do not rush. Beautiful things grow slowly"
+},
+{
+"id": "2027-02-15_2_afternoon",
+"dueAt": "2027-02-15T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ Coffee or tea right now?",
+"frase": "Sit in the sun a little. Let it love you back"
+},
+{
+"id": "2027-02-15_3_night",
+"dueAt": "2027-02-15T21:00:00-05:00",
+"legenda": "Good night! 🌙 What are you thankful for tonight?",
+"frase": "A calm heart is the softest pillow"
+},
+{
+"id": "2027-02-16_1_morning",
+"dueAt": "2027-02-16T07:30:00-05:00",
+"legenda": "Good morning! 💛 How did you sleep last night?",
+"frase": "Let go of the weight and keep the lesson"
+},
+{
+"id": "2027-02-16_2_afternoon",
+"dueAt": "2027-02-16T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What did you have for lunch?",
+"frase": "One step, one breath, one blessing at a time"
+},
+{
+"id": "2027-02-16_3_night",
+"dueAt": "2027-02-16T21:00:00-05:00",
+"legenda": "Good night! ✨ Early sleeper or night owl?",
+"frase": "Leave your worries at the door of the night"
+},
+{
+"id": "2027-02-17_1_morning",
+"dueAt": "2027-02-17T07:30:00-05:00",
+"legenda": "Good morning! ☀️ What is the first thing you do when you wake up?",
+"frase": "May you feel loved in every hour of this day"
+},
+{
+"id": "2027-02-17_2_afternoon",
+"dueAt": "2027-02-17T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What is the best thing that happened today?",
+"frase": "May this day give back all the love you put in"
+},
+{
+"id": "2027-02-17_3_night",
+"dueAt": "2027-02-17T21:00:00-05:00",
+"legenda": "Good night! 💜 What helps you fall asleep?",
+"frase": "May the silence of the night bring you comfort"
+},
+{
+"id": "2027-02-18_1_morning",
+"dueAt": "2027-02-18T07:30:00-05:00",
+"legenda": "Good morning! 🌷 Where are you waking up today?",
+"frase": "There is a reason you woke up today. Go find it"
+},
+{
+"id": "2027-02-18_2_afternoon",
+"dueAt": "2027-02-18T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 Where are you spending the afternoon?",
+"frase": "Sweet afternoons are made of simple things"
+},
+{
+"id": "2027-02-18_3_night",
+"dueAt": "2027-02-18T21:00:00-05:00",
+"legenda": "Good night! ⭐ Who are you praying for tonight?",
+"frase": "You are doing better than you think. Good rest"
+},
+{
+"id": "2027-02-19_1_morning",
+"dueAt": "2027-02-19T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What are you looking forward to today?",
+"frase": "Hope is the first cup of the morning. Drink it all"
+},
+{
+"id": "2027-02-19_2_afternoon",
+"dueAt": "2027-02-19T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 What is your favorite way to relax?",
+"frase": "You have survived every storm so far. Enjoy the sun"
+},
+{
+"id": "2027-02-19_3_night",
+"dueAt": "2027-02-19T21:00:00-05:00",
+"legenda": "Good night! 🌌 One word for your day?",
+"frase": "Hope sleeps lightly and wakes up early"
+},
+{
+"id": "2027-02-20_1_morning",
+"dueAt": "2027-02-20T07:30:00-05:00",
+"legenda": "Good morning! ☕ Who are you sending good vibes to today?",
+"frase": "May your smile be brighter than your worries today"
+},
+{
+"id": "2027-02-20_2_afternoon",
+"dueAt": "2027-02-20T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Who deserves a thank you today?",
+"frase": "May you be surrounded by laughter this afternoon"
+},
+{
+"id": "2027-02-20_3_night",
+"dueAt": "2027-02-20T21:00:00-05:00",
+"legenda": "Good night! 💤 Can you see the moon from your window?",
+"frase": "May you be covered in peace from head to toe"
+},
+{
+"id": "2027-02-21_1_morning",
+"dueAt": "2027-02-21T07:30:00-05:00",
+"legenda": "Good morning! 🌼 One word for your morning?",
+"frase": "Be the warm hello someone needs this morning"
+},
+{
+"id": "2027-02-21_2_afternoon",
+"dueAt": "2027-02-21T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ One word for your day so far?",
+"frase": "Save some energy for what makes you happy"
+},
+{
+"id": "2027-02-21_3_night",
+"dueAt": "2027-02-21T21:00:00-05:00",
+"legenda": "Good night! 🌙 What made you smile today?",
+"frase": "Thank God for today and trust Him with tomorrow"
+},
+{
+"id": "2027-02-22_1_morning",
+"dueAt": "2027-02-22T07:30:00-05:00",
+"legenda": "Good morning! 💛 How is the weather where you live?",
+"frase": "Your story is not over. Today is a new page"
+},
+{
+"id": "2027-02-22_2_afternoon",
+"dueAt": "2027-02-22T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What are you doing this evening?",
+"frase": "Be the calm in someone's busy day"
+},
+{
+"id": "2027-02-22_3_night",
+"dueAt": "2027-02-22T21:00:00-05:00",
+"legenda": "Good night! ✨ What time do you usually go to bed?",
+"frase": "Dream sweetly. You deserve beautiful things"
+},
+{
+"id": "2027-02-23_1_morning",
+"dueAt": "2027-02-23T07:30:00-05:00",
+"legenda": "Good morning! ☀️ What made you smile this morning?",
+"frase": "May this day be kind to you from beginning to end"
+},
+{
+"id": "2027-02-23_2_afternoon",
+"dueAt": "2027-02-23T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 Sunny or cloudy where you are?",
+"frase": "May your hope be stronger than your tiredness"
+},
+{
+"id": "2027-02-23_3_night",
+"dueAt": "2027-02-23T21:00:00-05:00",
+"legenda": "Good night! 💜 What are you looking forward to tomorrow?",
+"frase": "May tonight be the rest your heart has asked for"
+},
+{
+"id": "2027-02-24_1_morning",
+"dueAt": "2027-02-24T07:30:00-05:00",
+"legenda": "Good morning! 🌷 Early bird or five more minutes?",
+"frase": "Fill your day with people who feel like sunshine"
+},
+{
+"id": "2027-02-24_2_afternoon",
+"dueAt": "2027-02-24T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What always makes you laugh?",
+"frase": "It is okay to do less and feel more today"
+},
+{
+"id": "2027-02-24_3_night",
+"dueAt": "2027-02-24T21:00:00-05:00",
+"legenda": "Good night! ⭐ Fan on or total silence?",
+"frase": "The stars came out just to say you did well"
+},
+{
+"id": "2027-02-25_1_morning",
+"dueAt": "2027-02-25T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What is for breakfast?",
+"frase": "Even small progress is still progress. Be proud"
+},
+{
+"id": "2027-02-25_2_afternoon",
+"dueAt": "2027-02-25T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 Sweet or salty snack?",
+"frase": "Friends are the flowers in the garden of life"
+},
+{
+"id": "2027-02-25_3_night",
+"dueAt": "2027-02-25T21:00:00-05:00",
+"legenda": "Good night! 🌌 What was your small win today?",
+"frase": "Let go, lie down, and let tomorrow surprise you"
+},
+{
+"id": "2027-02-26_1_morning",
+"dueAt": "2027-02-26T07:30:00-05:00",
+"legenda": "Good morning! ☕ What song starts your day right?",
+"frase": "May good health and good company be with you today"
+},
+{
+"id": "2027-02-26_2_afternoon",
+"dueAt": "2027-02-26T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 What is one thing you finished today?",
+"frase": "May your afternoon be as warm as your heart"
+},
+{
+"id": "2027-02-26_3_night",
+"dueAt": "2027-02-26T21:00:00-05:00",
+"legenda": "Good night! 💤 Tea before bed, yes or no?",
+"frase": "May your last thought tonight be a happy one"
+},
+{
+"id": "2027-02-27_1_morning",
+"dueAt": "2027-02-27T07:30:00-05:00",
+"legenda": "Good morning! 🌼 Who do you want to hug today?",
+"frase": "Wherever you go today, take love with you"
+},
+{
+"id": "2027-02-27_2_afternoon",
+"dueAt": "2027-02-27T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ Who would you like to have coffee with?",
+"frase": "Remember to be thankful for this very moment"
+},
+{
+"id": "2027-02-27_3_night",
+"dueAt": "2027-02-27T21:00:00-05:00",
+"legenda": "Good night! 🌙 Who did you talk to today that made you happy?",
+"frase": "Nobody carries the world while they sleep. Put it down"
+},
+{
+"id": "2027-02-28_1_morning",
+"dueAt": "2027-02-28T07:30:00-05:00",
+"legenda": "Good morning! 💛 What is one good thing about today?",
+"frase": "Peace begins when you stop fighting the morning"
+},
+{
+"id": "2027-02-28_2_afternoon",
+"dueAt": "2027-02-28T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What is your comfort food?",
+"frase": "Your smile may be the miracle someone needs"
+},
+{
+"id": "2027-02-28_3_night",
+"dueAt": "2027-02-28T21:00:00-05:00",
+"legenda": "Good night! ✨ Books or TV before bed?",
+"frase": "A thankful goodnight makes a brighter good morning"
+},
+{
+"id": "2027-03-01_1_morning",
+"dueAt": "2027-03-01T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Sunrise at the beach or in the mountains?",
+"frase": "May you receive today the same love you share"
+},
+{
+"id": "2027-03-01_2_afternoon",
+"dueAt": "2027-03-01T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 Nap or walk this afternoon?",
+"frase": "May unexpected joy knock on your door today"
+},
+{
+"id": "2027-03-01_3_night",
+"dueAt": "2027-03-01T21:00:00-05:00",
+"legenda": "Good night! 💜 What are you letting go of tonight?",
+"frase": "May your heart feel at home tonight"
+},
+{
+"id": "2027-03-02_1_morning",
+"dueAt": "2027-03-02T07:30:00-05:00",
+"legenda": "Good morning! 🌷 What are you praying for today?",
+"frase": "Believe in the good that is on its way to you"
+},
+{
+"id": "2027-03-02_2_afternoon",
+"dueAt": "2027-03-02T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What made you smile today?",
+"frase": "Leave a little love everywhere you go"
+},
+{
+"id": "2027-03-02_3_night",
+"dueAt": "2027-03-02T21:00:00-05:00",
+"legenda": "Good night! ⭐ Where would you like to wake up tomorrow?",
+"frase": "Slow breath, soft light, sweet dreams"
+},
+{
+"id": "2027-03-03_1_morning",
+"dueAt": "2027-03-03T07:30:00-05:00",
+"legenda": "Good morning! 🌸 What are you grateful for today?",
+"frase": "Today is a lovely day to start over"
+},
+{
+"id": "2027-03-03_2_afternoon",
+"dueAt": "2027-03-03T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 How is your day going so far?",
+"frase": "Not every day is easy, but every day has something good"
+},
+{
+"id": "2027-03-03_3_night",
+"dueAt": "2027-03-03T21:00:00-05:00",
+"legenda": "Good night! 🌌 What was the best part of your day?",
+"frase": "Tomorrow has not made any mistakes yet"
+},
+{
+"id": "2027-03-04_1_morning",
+"dueAt": "2027-03-04T07:30:00-05:00",
+"legenda": "Good morning! ☕ Coffee or tea this morning?",
+"frase": "May your hands be busy and your heart be at rest"
+},
+{
+"id": "2027-03-04_2_afternoon",
+"dueAt": "2027-03-04T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 Coffee or tea right now?",
+"frase": "May your plans work out better than you imagined"
+},
+{
+"id": "2027-03-04_3_night",
+"dueAt": "2027-03-04T21:00:00-05:00",
+"legenda": "Good night! 💤 What are you thankful for tonight?",
+"frase": "May kindness find you even in your dreams"
+},
+{
+"id": "2027-03-05_1_morning",
+"dueAt": "2027-03-05T07:30:00-05:00",
+"legenda": "Good morning! 🌼 How did you sleep last night?",
+"frase": "Count your blessings before you count your tasks"
+},
+{
+"id": "2027-03-05_2_afternoon",
+"dueAt": "2027-03-05T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What did you have for lunch?",
+"frase": "Laugh loudly, love deeply, rest often"
+},
+{
+"id": "2027-03-05_3_night",
+"dueAt": "2027-03-05T21:00:00-05:00",
+"legenda": "Good night! 🌙 Early sleeper or night owl?",
+"frase": "Hug the ones you love before you say goodnight"
+},
+{
+"id": "2027-03-06_1_morning",
+"dueAt": "2027-03-06T07:30:00-05:00",
+"legenda": "Good morning! 💛 What is the first thing you do when you wake up?",
+"frase": "You bring color to the lives of others. Thank you"
+},
+{
+"id": "2027-03-06_2_afternoon",
+"dueAt": "2027-03-06T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ What is the best thing that happened today?",
+"frase": "A kind word costs nothing and stays forever"
+},
+{
+"id": "2027-03-06_3_night",
+"dueAt": "2027-03-06T21:00:00-05:00",
+"legenda": "Good night! ✨ What helps you fall asleep?",
+"frase": "Rest is part of the journey too"
+},
+{
+"id": "2027-03-07_1_morning",
+"dueAt": "2027-03-07T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Where are you waking up today?",
+"frase": "May today be lighter than yesterday"
+},
+{
+"id": "2027-03-07_2_afternoon",
+"dueAt": "2027-03-07T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 Where are you spending the afternoon?",
+"frase": "May the rest of today be soft on your heart"
+},
+{
+"id": "2027-03-07_3_night",
+"dueAt": "2027-03-07T21:00:00-05:00",
+"legenda": "Good night! 💜 Who are you praying for tonight?",
+"frase": "May this night give you new strength"
+},
+{
+"id": "2027-03-08_1_morning",
+"dueAt": "2027-03-08T07:30:00-05:00",
+"legenda": "Good morning! 🌷 What are you looking forward to today?",
+"frase": "Trust the timing of your life. It knows the way"
+},
+{
+"id": "2027-03-08_2_afternoon",
+"dueAt": "2027-03-08T13:00:00-05:00",
+"legenda": "Good afternoon! 🌿 What is your favorite way to relax?",
+"frase": "You do not have to be perfect to be wonderful"
+},
+{
+"id": "2027-03-08_3_night",
+"dueAt": "2027-03-08T21:00:00-05:00",
+"legenda": "Good night! ⭐ One word for your day?",
+"frase": "You have done your part. Let the night do the rest"
+},
+{
+"id": "2027-03-09_1_morning",
+"dueAt": "2027-03-09T07:30:00-05:00",
+"legenda": "Good morning! 🌸 Who are you sending good vibes to today?",
+"frase": "Hug a little longer today. Love needs time"
+},
+{
+"id": "2027-03-09_2_afternoon",
+"dueAt": "2027-03-09T13:00:00-05:00",
+"legenda": "Good afternoon! 🧡 Who deserves a thank you today?",
+"frase": "Every day has a golden hour. Look for yours"
+},
+{
+"id": "2027-03-09_3_night",
+"dueAt": "2027-03-09T21:00:00-05:00",
+"legenda": "Good night! 🌌 Can you see the moon from your window?",
+"frase": "The day was long, but love was longer"
+},
+{
+"id": "2027-03-10_1_morning",
+"dueAt": "2027-03-10T07:30:00-05:00",
+"legenda": "Good morning! ☕ One word for your morning?",
+"frase": "May you find a reason to laugh out loud today"
+},
+{
+"id": "2027-03-10_2_afternoon",
+"dueAt": "2027-03-10T13:00:00-05:00",
+"legenda": "Good afternoon! 🌼 One word for your day so far?",
+"frase": "May comfort find you wherever you are right now"
+},
+{
+"id": "2027-03-10_3_night",
+"dueAt": "2027-03-10T21:00:00-05:00",
+"legenda": "Good night! 💤 What made you smile today?",
+"frase": "May sweet memories keep you warm tonight"
+},
+{
+"id": "2027-03-11_1_morning",
+"dueAt": "2027-03-11T07:30:00-05:00",
+"legenda": "Good morning! 🌼 How is the weather where you live?",
+"frase": "What is meant for you will not pass you by"
+},
+{
+"id": "2027-03-11_2_afternoon",
+"dueAt": "2027-03-11T13:00:00-05:00",
+"legenda": "Good afternoon! ☀️ What are you doing this evening?",
+"frase": "Take care of your heart this afternoon"
+},
+{
+"id": "2027-03-11_3_night",
+"dueAt": "2027-03-11T21:00:00-05:00",
+"legenda": "Good night! 🌙 What time do you usually go to bed?",
+"frase": "There is no dark night without its stars"
+},
+{
+"id": "2027-03-12_1_morning",
+"dueAt": "2027-03-12T07:30:00-05:00",
+"legenda": "Good morning! 💛 What made you smile this morning?",
+"frase": "Let your faith be bigger than your fear today"
+},
+{
+"id": "2027-03-12_2_afternoon",
+"dueAt": "2027-03-12T13:00:00-05:00",
+"legenda": "Good afternoon! ☕ Sunny or cloudy where you are?",
+"frase": "Life is sweeter when it is shared"
+},
+{
+"id": "2027-03-12_3_night",
+"dueAt": "2027-03-12T21:00:00-05:00",
+"legenda": "Good night! ✨ What are you looking forward to tomorrow?",
+"frase": "Sleep well. Your blessings are already on the way"
+},
+{
+"id": "2027-03-13_1_morning",
+"dueAt": "2027-03-13T07:30:00-05:00",
+"legenda": "Good morning! ☀️ Early bird or five more minutes?",
+"frase": "May the morning light warm your heart and your home"
+},
+{
+"id": "2027-03-13_2_afternoon",
+"dueAt": "2027-03-13T13:00:00-05:00",
+"legenda": "Good afternoon! 🌻 What always makes you laugh?",
+"frase": "May you finish today with peace and pride"
+},
+{
+"id": "2027-03-13_3_night",
+"dueAt": "2027-03-13T21:00:00-05:00",
+"legenda": "Good night! 💜 Fan on or total silence?",
+"frase": "May you wake up lighter than you went to bed"
+},
+{
+"id": "2027-03-14_1_morning",
+"dueAt": "2027-03-14T07:30:00-04:00",
+"legenda": "Good morning! 🌷 What is for breakfast?",
+"frase": "Drink your coffee slowly. Life can wait five minutes"
+},
+{
+"id": "2027-03-14_2_afternoon",
+"dueAt": "2027-03-14T13:00:00-04:00",
+"legenda": "Good afternoon! 🌿 Sweet or salty snack?",
+"frase": "Keep the faith. The best view comes after the climb"
+},
+{
+"id": "2027-03-14_3_night",
+"dueAt": "2027-03-14T21:00:00-04:00",
+"legenda": "Good night! ⭐ What was your small win today?",
+"frase": "Be proud of the small things you did today"
+},
+{
+"id": "2027-03-15_1_morning",
+"dueAt": "2027-03-15T07:30:00-04:00",
+"legenda": "Good morning! 🌸 What song starts your day right?",
+"frase": "A good day starts with one good thought"
+},
+{
+"id": "2027-03-15_2_afternoon",
+"dueAt": "2027-03-15T13:00:00-04:00",
+"legenda": "Good afternoon! 🧡 What is one thing you finished today?",
+"frase": "Good company makes any afternoon beautiful"
+},
+{
+"id": "2027-03-15_3_night",
+"dueAt": "2027-03-15T21:00:00-04:00",
+"legenda": "Good night! 🌌 Tea before bed, yes or no?",
+"frase": "Quiet night, quiet mind, happy heart"
+},
+{
+"id": "2027-03-16_1_morning",
+"dueAt": "2027-03-16T07:30:00-04:00",
+"legenda": "Good morning! ☕ Who do you want to hug today?",
+"frase": "May your prayers be answered in the sweetest way"
+},
+{
+"id": "2027-03-16_2_afternoon",
+"dueAt": "2027-03-16T13:00:00-04:00",
+"legenda": "Good afternoon! 🌼 Who would you like to have coffee with?",
+"frase": "May every worry you carry become lighter now"
+},
+{
+"id": "2027-03-16_3_night",
+"dueAt": "2027-03-16T21:00:00-04:00",
+"legenda": "Good night! 💤 Who did you talk to today that made you happy?",
+"frase": "May every tear of today become a smile tomorrow"
+},
+{
+"id": "2027-03-17_1_morning",
+"dueAt": "2027-03-17T07:30:00-04:00",
+"legenda": "Good morning and Happy St. Patrick's Day! 🍀 Are you wearing green today?",
+"frase": "May luck, love and laughter find you this St. Patrick's Day"
+},
+{
+"id": "2027-03-17_2_afternoon",
+"dueAt": "2027-03-17T13:00:00-04:00",
+"legenda": "Good afternoon! ☀️ What is your comfort food?",
+"frase": "The world is better with you in it"
+},
+{
+"id": "2027-03-17_3_night",
+"dueAt": "2027-03-17T21:00:00-04:00",
+"legenda": "Good night! 🌙 Books or TV before bed?",
+"frase": "Close the day with a grateful whisper"
+},
+{
+"id": "2027-03-18_1_morning",
+"dueAt": "2027-03-18T07:30:00-04:00",
+"legenda": "Good morning! 💛 Sunrise at the beach or in the mountains?",
+"frase": "Never forget how many people smile because of you"
+},
+{
+"id": "2027-03-18_2_afternoon",
+"dueAt": "2027-03-18T13:00:00-04:00",
+"legenda": "Good afternoon! ☕ Nap or walk this afternoon?",
+"frase": "Choose to be happy with what today has given you"
+},
+{
+"id": "2027-03-18_3_night",
+"dueAt": "2027-03-18T21:00:00-04:00",
+"legenda": "Good night! ✨ What are you letting go of tonight?",
+"frase": "Your heart needs rest as much as your body"
+},
+{
+"id": "2027-03-19_1_morning",
+"dueAt": "2027-03-19T07:30:00-04:00",
+"legenda": "Good morning! ☀️ What are you praying for today?",
+"frase": "Make room for joy today and watch it move in"
+},
+{
+"id": "2027-03-19_2_afternoon",
+"dueAt": "2027-03-19T13:00:00-04:00",
+"legenda": "Good afternoon! 🌻 What made you smile today?",
+"frase": "May your day be full of open doors and open arms"
+},
+{
+"id": "2027-03-19_3_night",
+"dueAt": "2027-03-19T21:00:00-04:00",
+"legenda": "Good night! 💜 Where would you like to wake up tomorrow?",
+"frase": "May peace be the last thing you feel tonight"
+},
+{
+"id": "2027-03-20_1_morning",
+"dueAt": "2027-03-20T07:30:00-04:00",
+"legenda": "Good morning! 🌸 First day of spring! What is your favorite flower?",
+"frase": "Spring is here. May your heart bloom right along with it"
+},
+{
+"id": "2027-03-20_2_afternoon",
+"dueAt": "2027-03-20T13:00:00-04:00",
+"legenda": "Good afternoon! 🌿 How is your day going so far?",
+"frase": "Let someone know you are thinking of them"
+},
+{
+"id": "2027-03-20_3_night",
+"dueAt": "2027-03-20T21:00:00-04:00",
+"legenda": "Good night! ⭐ What was the best part of your day?",
+"frase": "Lay down your worries and pick up your dreams"
+},
+{
+"id": "2027-03-21_1_morning",
+"dueAt": "2027-03-21T07:30:00-04:00",
+"legenda": "Good morning! 🌸 Coffee or tea this morning?",
+"frase": "May your day be full of little miracles"
+},
+{
+"id": "2027-03-21_2_afternoon",
+"dueAt": "2027-03-21T13:00:00-04:00",
+"legenda": "Good afternoon! 🧡 Coffee or tea right now?",
+"frase": "Warm sun, warm heart, warm wishes for you"
+},
+{
+"id": "2027-03-21_3_night",
+"dueAt": "2027-03-21T21:00:00-04:00",
+"legenda": "Good night! 🌌 What are you thankful for tonight?",
+"frase": "Good night to you and everyone you hold dear"
+},
+{
+"id": "2027-03-22_1_morning",
+"dueAt": "2027-03-22T07:30:00-04:00",
+"legenda": "Good morning! ☕ How did you sleep last night?",
+"frase": "The sun came up, and so did you. That is enough"
+},
+{
+"id": "2027-03-22_2_afternoon",
+"dueAt": "2027-03-22T13:00:00-04:00",
+"legenda": "Good afternoon! 🌼 What did you have for lunch?",
+"frase": "May love follow you home this evening"
+},
+{
+"id": "2027-03-22_3_night",
+"dueAt": "2027-03-22T21:00:00-04:00",
+"legenda": "Good night! 💤 Early sleeper or night owl?",
+"frase": "May the morning find you rested and full of hope"
+},
+{
+"id": "2027-03-23_1_morning",
+"dueAt": "2027-03-23T07:30:00-04:00",
+"legenda": "Good morning! 🌼 What is the first thing you do when you wake up?",
+"frase": "Be gentle with yourself. You are still growing"
+},
+{
+"id": "2027-03-23_2_afternoon",
+"dueAt": "2027-03-23T13:00:00-04:00",
+"legenda": "Good afternoon! ☀️ What is the best thing that happened today?",
+"frase": "Plant kindness today. It always grows back"
+},
+{
+"id": "2027-03-23_3_night",
+"dueAt": "2027-03-23T21:00:00-04:00",
+"legenda": "Good night! 🌙 What helps you fall asleep?",
+"frase": "The moon says rest, the stars say all is well"
+},
+{
+"id": "2027-03-24_1_morning",
+"dueAt": "2027-03-24T07:30:00-04:00",
+"legenda": "Good morning! 💛 Where are you waking up today?",
+"frase": "May love be the first and last thing you feel today"
+},
+{
+"id": "2027-03-24_2_afternoon",
+"dueAt": "2027-03-24T13:00:00-04:00",
+"legenda": "Good afternoon! ☕ Where are you spending the afternoon?",
+"frase": "There is still time to make today beautiful"
+},
+{
+"id": "2027-03-24_3_night",
+"dueAt": "2027-03-24T21:00:00-04:00",
+"legenda": "Good night! ✨ Who are you praying for tonight?",
+"frase": "Tonight, let love have the last word"
+}
+]
